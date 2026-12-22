@@ -1,10 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-    --color-light-yellow: #FFE3B3;
-    --color-yellow: #FFC872;
-    --color-primary: #1C1C1C;
-    --color-dark-blue: #3c3e40;
+    --color-primary: #191A1E;
+    --color-secondary: #262626;
+    --color-ligh-secondary: #474742;
+    --color-info: #4169E1;
+    --color-warning: #BFFF5F;
 }
 
 ::-webkit-scrollbar {
@@ -29,4 +30,13 @@ body {
     font-family: "DM Sans", sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
+}
+
+.bricolage-grotesque-font {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 500;
 }
