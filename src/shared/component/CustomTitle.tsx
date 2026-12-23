@@ -4,6 +4,6 @@ interface Props {
 
 export const CustomTitle = ({ title }: Props) => {
     return (
-        <h1 className="staatliches-font pb-3 text-6xl text-center md:text-5xl md:text-left text-white">{title}</h1>
+        <h1 className="bricolage-grotesque-font text-[#F2F2F2] pb-3 text-center md:text-left text-[clamp(2.5rem,7vw,6rem)] leading-[0.95] wrap-break-word">{title}</h1>
     )
 }
